@@ -1,0 +1,191 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bad+Script&family=Great+Vibes&family=Lobster&family=Meie+Script&family=Oleo+Script&display=swap');
+
+
+a {
+    color: inherit;
+    text-decoration: none;
+
+}
+
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #6B0000;
+    font-family: Arial, sans-serif;
+}
+
+.tittle{
+    font-family: 'Lobster', cursive;
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+}
+
+
+
+header {
+    position: fixed;
+}
+
+.style{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    font-weight: bold;
+    font-size: 20px;
+    gap: 20px;
+    color: white
+}
+
+.logo{
+    font-size: 40px;
+    margin-right: auto;
+    margin-left: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.fon {
+    font-family: "Meie Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #6B0000;
+    height: 70px;
+    width: 100%;
+    align-items: center;
+    display: flex;
+    padding-right: 20px;
+}
+
+.wrapper {
+    display: flex;
+    justify-content: center;  
+    padding: 80px 20px;
+    
+}
+
+.text{
+    background-color: #DF0000;
+    color: white;
+    border-radius: 89px;       
+    padding: 20px 40px;
+    font-weight:bold;
+    font-size: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: 'Lobster', cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.coca-cola-img {
+    height: auto;
+    object-fit: cover;
+}
+html {
+    scroll-behavior: smooth;
+}
+.section {  
+    color: white;
+}
+
+article {
+    margin: 40px 0; 
+    padding: 20px;
+    background-color: #A60000; 
+    border-radius: 20px;
+    color: white;
+}
+.abcd{
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+
+
+    height: 70px;
+    width: 100%;
+    align-items: center;
+    display: flex;
+    padding-right: 20px;
+
+}
+
+#contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.ab{
+background-color: #DF0000;
+    color: white;
+    border-radius: 89px;
+    padding: 15px 25px;             
+    margin: 40px auto;     
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+
+}
+.text2  {
+    background-color: #A60000;
+    color: white;
+    border-radius: 89px;       
+    padding: 20px 40px;
+    font-weight:bold;
+    font-size: 20px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;     
+    justify-content: flex-start; 
+    align-items: flex-start;  
+}
+
+.shrift2 {
+    font-family: 'Lobster', cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #6B0000;
+    color: white;
+    font-size: 14px;
+    font-family: 'Lobster', cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #A60000;
+    border-radius: 89px;
+}
+.coca-cola-img {
+    position: sticky;
+    top: 100px;
+    width: 300px;
+}
+.coca-cola-img {
+    transition: transform 0.3s;
+}
+
+.coca-cola-img:hover {
+    transform: translateY(-15px);
+}
+.ab {
+    transition: transform 0.3s;
+}
+
+.ab:hover {
+    transform: translateY(-10px);
+}
